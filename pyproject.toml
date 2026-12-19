@@ -1,0 +1,12 @@
+[project]
+name = "watsonx-data-mcp"
+version = "0.1.0"
+description = "MCP server for the Spark engine in IBM watsonx.data"
+# mcp 2.x needs Python 3.11+; IBM's PyHive query-server client supports up to 3.12.
+requires-python = ">=3.11,<3.13"
+dependencies = [
+    "mcp>=2.4,<3",
+    "requests>=2.31",
+    "thrift>=0.16",
+    "PyHive[hive_pure_sasl]==0.7.0",
+]
